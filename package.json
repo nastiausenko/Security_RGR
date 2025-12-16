@@ -1,0 +1,8 @@
+{
+  "name": "rgr",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/main.js"
+  }
+}
